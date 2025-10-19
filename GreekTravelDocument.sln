@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{0337A6AE-E0F4-4C6D-BA13-521621C8D0D0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{407022A4-252B-4A39-9B28-ABC18C140D60}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GreekTravelDocument", "src\GreekTravelDocument\GreekTravelDocument.csproj", "{F10AADF8-2AD6-42D5-9851-901B7FB933AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GreekTravelDocument.Tests", "tests\GreekTravelDocument.Tests\GreekTravelDocument.Tests.csproj", "{098EDB29-53FA-4685-92BB-D10842B10B37}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "files", "files", "{C05BD768-5533-4C24-8BBD-D7E69EE1B556}"
+	ProjectSection(SolutionItems) = preProject
+		.github\workflows\test.yml = .github\workflows\test.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F10AADF8-2AD6-42D5-9851-901B7FB933AA} = {0337A6AE-E0F4-4C6D-BA13-521621C8D0D0}
+		{098EDB29-53FA-4685-92BB-D10842B10B37} = {407022A4-252B-4A39-9B28-ABC18C140D60}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F10AADF8-2AD6-42D5-9851-901B7FB933AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F10AADF8-2AD6-42D5-9851-901B7FB933AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F10AADF8-2AD6-42D5-9851-901B7FB933AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F10AADF8-2AD6-42D5-9851-901B7FB933AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{098EDB29-53FA-4685-92BB-D10842B10B37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{098EDB29-53FA-4685-92BB-D10842B10B37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{098EDB29-53FA-4685-92BB-D10842B10B37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{098EDB29-53FA-4685-92BB-D10842B10B37}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
